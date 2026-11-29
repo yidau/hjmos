@@ -1,0 +1,2 @@
+Hello from HJMOS file system!
+This is a test text file stored on the virtio-blk disk.
